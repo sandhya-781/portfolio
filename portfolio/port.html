@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Sandhya P | Portfolio</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins', sans-serif;
+}
+
+body{
+    background: linear-gradient(120deg,#ffecd2,#c2e9fb);
+    color:#333;
+}
+
+/* Header */
+header{
+    background: linear-gradient(135deg,#667eea,#764ba2);
+    color:white;
+    padding:60px 20px;
+}
+
+.header-content{
+    max-width:1100px;
+    margin:auto;
+    display:flex;
+    align-items:center;
+    gap:40px;
+}
+
+/* Profile Image */
+.profile-pic{
+    width:170px;
+    height:170px;
+    border-radius:50%;
+    border:6px solid white;
+    object-fit:cover;
+}
+
+/* Header Text */
+.header-text h1{
+    font-size:42px;
+    letter-spacing:2px;
+}
+
+.header-text p{
+    font-size:18px;
+    margin-top:10px;
+}
+
+/* Navigation */
+nav{
+    background:rgba(255,255,255,0.95);
+    padding:15px;
+    text-align:center;
+    position:sticky;
+    top:0;
+    z-index:100;
+}
+
+nav a{
+    margin:0 18px;
+    text-decoration:none;
+    font-weight:600;
+    color:#764ba2;
+}
+
+nav a:hover{
+    text-decoration: underline;
+}
+
+/* Sections */
+section{
+    padding:55px 20px;
+}
+
+.container{
+    max-width:1100px;
+    margin:auto;
+}
+
+h2{
+    text-align:center;
+    font-size:34px;
+    margin-bottom:35px;
+    color:#4a4a4a;
+}
+
+/* Card */
+.card{
+    background:rgba(255,255,255,0.85);
+    border-radius:20px;
+    padding:30px;
+    box-shadow:0 15px 30px rgba(0,0,0,0.15);
+}
+
+/* Skills */
+.skills span{
+    display:inline-block;
+    padding:12px 20px;
+    margin:10px;
+    border-radius:30px;
+    background:#667eea;
+    color:white;
+    font-weight:500;
+}
+
+/* Lists */
+ul li{
+    margin:12px 0;
+    font-size:17px;
+}
+
+/* Contact */
+.contact p{
+    font-size:17px;
+    margin:10px 0;
+}
+
+.links a{
+    display:inline-block;
+    margin:10px 15px 0 0;
+    padding:10px 18px;
+    border-radius:25px;
+    background:#ff6a00;
+    color:white;
+    text-decoration:none;
+    font-weight:500;
+}
+
+.links a:hover{
+    opacity:0.9;
+}
+
+/* Footer */
+footer{
+    background:#667eea;
+    color:white;
+    text-align:center;
+    padding:18px;
+    margin-top:40px;
+}
+
+/* Responsive (mobile) */
+@media (max-width:768px){
+    .header-content{
+        flex-direction:column;
+        text-align:center;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="header-content">
+        <!-- Left Image -->
+        <img src="sandhya.png" alt="Sandhya P" class="profile-pic">
+
+        <!-- Right Text -->
+        <div class="header-text">
+            <h1>SANDHYA P</h1>
+            <p>Computer Science Student | Full Stack Developer | UI/UX Designer</p>
+        </div>
+    </div>
+</header>
+
+<nav>
+    <a href="#about">About</a>
+    <a href="#education">Education</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#certificates">Certificates</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section id="about">
+<div class="container">
+<h2>Career Objective</h2>
+<div class="card">
+Passionate Computer Science student aspiring to become a skilled Full Stack Developer
+and UI/UX Designer, focused on building visually appealing and user-friendly digital experiences.
+</div>
+</div>
+</section>
+
+<section id="education">
+<div class="container">
+<h2>Education</h2>
+<div class="card">
+<ul>
+<li><b>B.E Computer Science Engineering</b> – Bannari Amman Institute of Technology (CGPA: 7.9)</li>
+<li><b>HSC (2024)</b> – Bannari Amman Vidya Niketan – 94.5%</li>
+<li><b>SSLC (2022)</b> – Sri Ragavendra Matric Hr. Sec. School – 91.6%</li>
+</ul>
+</div>
+</div>
+</section>
+
+<section id="skills">
+<div class="container">
+<h2>Skills</h2>
+<div class="card skills">
+<span>HTML</span>
+<span>UI/UX Design</span>
+<span>C (Intermediate)</span>
+<span>Python (Basics)</span>
+<span>Figma</span>
+<span>Canva</span>
+<span>MS Word</span>
+<span>PowerPoint</span>
+</div>
+</div>
+</section>
+
+<section id="projects">
+<div class="container">
+<h2>Projects</h2>
+<div class="card">
+<ul>
+<li>Cofftea Website – UI/UX Design (Figma)</li>
+<li>Flight Registration Page – UI/UX Design (Figma)</li>
+</ul>
+</div>
+</div>
+</section>
+
+<section id="certificates">
+<div class="container">
+<h2>Certificates</h2>
+<div class="card">
+<ul>
+<li>Oracle Cloud Infrastructure Associate – Oracle</li>
+<li>UI/UX Designing Internship – Technohacks</li>
+<li>Celesta 2025 – Winning Certificate</li>
+</ul>
+</div>
+</div>
+</section>
+
+<section id="contact">
+<div class="container">
+<h2>Contact</h2>
+<div class="card contact">
+<p>📞 6383461967</p>
+<p>📧 sandhyap.cs24@bitsathy.ac.in</p>
+<p>📍 Sathyamangalam, Tamil Nadu</p>
+
+<div class="links">
+<a href="https://www.linkedin.com/in/sandhya-p-7b2744237/" target="_blank">LinkedIn</a>
+<a href="https://leetcode.com/u/Sandhya-p/" target="_blank">LeetCode</a>
+</div>
+</div>
+</div>
+</section>
+
+<footer>
+<p>© 2025 Sandhya P | Portfolio</p>
+</footer>
+
+</body>
+</html>
